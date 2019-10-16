@@ -17,7 +17,7 @@ sudo sh cuda_10.1.243_418.87.00_linux.run
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo ubuntu-drivers autoinstal
+sudo ubuntu-drivers autoinstall
 ```
 
 **then reboot**
