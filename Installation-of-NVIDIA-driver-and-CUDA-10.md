@@ -1,4 +1,4 @@
-Here are my (Mackenzie Mathis') tips for an easy installation. This is done on a fresh computer installation. 
+### Here are my (Mackenzie Mathis') tips for an easy installation. This is done on a fresh computer installation (Ubuntu 18.04 LTS)
 
 install gcc:
 
