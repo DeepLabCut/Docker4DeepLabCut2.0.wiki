@@ -2,35 +2,52 @@
 
 install gcc:
 
-`sudo apt install gcc`
+```
+sudo apt install gcc
+```
 
-then, download CUDA 10 from here: https://developer.nvidia.com/cuda-downloads and follow the instructions... with the exception that I also (afterwards): 
+then, download CUDA 10 from here: https://developer.nvidia.com/cuda-downloads and follow the instructions... ie:
 
-`sudo add-apt-repository ppa:graphics-drivers/ppa`
+```
+wget http://developer.download.nvidia.com/compute/cuda/10.1/Prod/local_installers/cuda_10.1.243_418.87.00_linux.run
+sudo sh cuda_10.1.243_418.87.00_linux.run
+```
+ with the exception that I also (afterwards): 
 
-`sudo apt update`
-
-`sudo ubuntu-drivers autoinstall`
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo ubuntu-drivers autoinstal
+```
 
 **then reboot**
 
 Check gcc -version:
 
-`gcc --version`
+```
+gcc --version
+```
 
 output: 
+```
+gcc (Ubuntu 7.3.0-27ubuntu1~18.04) 7.3.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE
+```
+Then:
+```
+sudo apt install nvidia-cuda-toolkit gcc-7
+```
 
-`gcc (Ubuntu 7.3.0-27ubuntu1~18.04) 7.3.0`
-`Copyright (C) 2017 Free Software Foundation, Inc.`
-`This is free software; see the source for copying conditions.  There is NO`
-`warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE`
-
-`sudo apt install nvidia-cuda-toolkit gcc-7`
-
-`nvcc --version`
+```
+nvcc --version
+```
 
 then you can check: 
 
-`nvidia-smi` 
+```
+nvidia-smi
+``` 
 
 and you'll see driver version, CUDA version, status of graphics card(s).
