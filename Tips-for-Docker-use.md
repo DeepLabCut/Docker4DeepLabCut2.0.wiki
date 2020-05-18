@@ -16,3 +16,7 @@ xauth nlist :0 | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
 - Third (after building your Docker image), make sure to mount the volumes: GPU=0 bash ./dlc-docker run -d -p 8888:8888 -v $XSOCK:$XSOCK -v $XAUTH:$XAUTH -e XAUTHORITY=$XAUTH -e USER_HOME=/deeplabcut --name deeplabcut dlc_user/deeplabcut
 
 Done! Now, you can execute xeyes (or any other x11 app) inside of the Docker image and have it pop up right on your local system
+
+**OTHER CONTAINER SYSTEMS + DEEPLABCUT:**
+
+https://github.com/KidElectric/dlc_protocol
