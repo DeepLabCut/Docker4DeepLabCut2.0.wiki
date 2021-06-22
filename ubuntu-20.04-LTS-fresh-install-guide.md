@@ -2,6 +2,8 @@ Hello!
 
 Another cookbook entry on how to install your freshly installed 20.04 LTS system for DLC use! Namely, CUDA, drivers, Docker, and anaconda!
 
+### Let's start with CUDA support for your GPU:
+
 `sudo apt install gcc`
 
 then:
@@ -74,7 +76,7 @@ Tue Jun 22 18:46:26 2021
                                                                                
 ```
 
-Next, Docker! 
+### Next, Docker! 
 
 ```
 sudo apt-get install \
@@ -125,7 +127,7 @@ Share images, automate workflows, and more with a free Docker ID:
 For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
-Next, Anaconda! 
+### Next, Anaconda! 
 
 Click here to get the ubuntu/linux package: https://www.anaconda.com/products/individual#linux
 
