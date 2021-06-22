@@ -1,6 +1,6 @@
-hello! 
+Hello! 
 
-Another cookbook entry on how to install your freshly installed 20.04 LTS system for DLC use!
+Another cookbook entry on how to install your freshly installed 20.04 LTS system for DLC use! Namely, CUDA, drivers, Docker, and anaconda!
 
 `sudo apt install gcc`
 
@@ -73,3 +73,7 @@ Tue Jun 22 18:46:26 2021
 +-------------------------------+----------------------+----------------------+
                                                                                
 ```
+
+Next, Docker! 
+
+`sudo apt  install docker.io `
