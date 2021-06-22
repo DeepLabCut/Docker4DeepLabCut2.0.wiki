@@ -76,4 +76,11 @@ Tue Jun 22 18:46:26 2021
 
 Next, Docker! 
 
-`sudo apt  install docker.io `
+```
+sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg \
+    lsb-release
+```
