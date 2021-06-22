@@ -25,4 +25,32 @@ sudo apt update
 sudo ubuntu-drivers autoinstall
 ```
 
+then:
 
+`reboot`
+
+re-open terminal and check gcc version:
+
+`gcc --version`
+
+output:
+```python
+gcc --version
+gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0
+Copyright (C) 2019 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+```
+Then finish installation:
+
+`sudo apt install nvidia-cuda-toolkit gcc-9`
+
+Then check: 
+
+`nvcc --version`
+
+All set! If error messages, read them carefully as they often tell you how to fix it, or what to google :D 
+
+Now you can see CUDA, DRIVER, GPU(s):
+
+`nvidia-smi`
