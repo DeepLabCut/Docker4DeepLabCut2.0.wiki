@@ -54,3 +54,22 @@ All set! If error messages, read them carefully as they often tell you how to fi
 Now you can see CUDA, DRIVER, GPU(s):
 
 `nvidia-smi`
+
+output:
+
+```python
+nvidia-smi
+Tue Jun 22 18:46:26 2021       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 465.19.01    Driver Version: 465.19.01    CUDA Version: 11.3     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA GeForce ...  On   | 00000000:0B:00.0  On |                  N/A |
+|  0%   46C    P8    11W / 200W |    252MiB /  8116MiB |      5%      Default |
+|                               |                      |                  N/A |
++-------------------------------+----------------------+----------------------+
+                                                                               
+```
